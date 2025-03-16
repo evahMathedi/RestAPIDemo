@@ -17,4 +17,9 @@ public class Hooks {
 
 
     }
+
+    @Before("@AddPlace")
+    public void beforeAddingPLace(){
+        System.out.println("I am adding a new place");
+    }
 }
