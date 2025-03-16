@@ -54,4 +54,9 @@ public class Utils {
         return js.get(key).toString();
 
     }
+
+    public static String getHello(){
+        return "Hello World!";
+
+    }
 }
