@@ -15,7 +15,6 @@ public class DemoForError {
                 .extract().response().asString();
 
         System.out.println(response);
-        System.out.println("Testing Git 1");
-        System.out.println("Testing Git 2");
+
     }
 }
